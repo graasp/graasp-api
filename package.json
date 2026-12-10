@@ -85,7 +85,7 @@
     "geoip-lite": "1.4.10",
     "h5p-standalone": "3.8.0",
     "http-status-codes": "2.3.0",
-    "i18next": "24.2.3",
+    "i18next": "26.3.4",
     "ioredis": "5.6.1",
     "jsonwebtoken": "9.0.2",
     "lib0": "0.2.114",
