@@ -98,7 +98,7 @@
     "node-fetch": "2",
     "nodemailer": "9.0.1",
     "openai": "6.3.0",
-    "papaparse": "5.5.3",
+    "papaparse": "5.7.1",
     "passport-custom": "1.1.1",
     "passport-jwt": "4.0.1",
     "passport-local": "1.0.0",
